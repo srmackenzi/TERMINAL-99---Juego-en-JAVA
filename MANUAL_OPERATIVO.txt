@@ -1,0 +1,49 @@
+=========================================================
+            TERMINAL 99 - MANUAL DE OPERADOR
+=========================================================
+CLASIFICADO: CONFIDENCIAL
+AÑO: 1999. FASE 3 DE OPERACION.
+
+>> SINOPSIS DE MISION
+Tu objetivo como pentester externo es comprometer el Servidor Corporativo antes de que la corrección del Y2K se aplique mediante un parche de seguridad a medianoche. Para ello debes descifrar un PIN numérico variable entre 1 y 100 alojado en el sistema de alta seguridad de la torre de la Megacorporación.
+
+>> RIESGOS MONITOREADOS (NIVEL DE RASTREO)
+No tienes fallas o "vidas" ilimitadas. Cada vez que fallas en adivinar el PIN correcto, los firewalls analizan los logs e incrementan el Rastreo hacia tu paradero físico en un 15%. 
+LLEGAR AL 100% de rastreo significa "Game Over", el FBI llamará a tu puerta y el acceso será permanentemente denegado.
+
+>> RECURSOS ASIGNADOS (CICLOS CPU)
+Dispones de exactamente 3 (tres) "Ciclos de CPU" a utilizar. Úsalos inteligentemente y de manera estratégica para activar Scripts preprogramados durante el transcurso de tu hackeo.
+
+>> LIBRERÍA DE SCRIPTS
+1) Script_NMAP (Costo: 1 CPU)
+   - Realiza un barrido heurístico algoritmico y reduce tu campo de visión indicándote si el PIN se encuentra en la primera o segunda mitad del segmento restante.
+   - CUÁNDO USAR: Idealmente al principio para descartar un bloque inmenso de números de un plumazo y no malgastar tus rastreos iniciales.
+
+2) Proxy_Bouncer (Costo: 2 CPUs)
+   - Pone un proxy rotativo que borra y falsifica tus huellas digitales por la red, enfriando la persecución y BAJANDO tu nivel de rastreo en un 25%.
+   - CUÁNDO USAR: Úsalo como medida de emergencia cuando tu Rastreo pise el 75% o superior. Te salva inmediatamente de perder el juego si estabas a punto de equivocarte.
+
+3) Decrypt_Paridad (Costo: 1 CPU)
+   - Lanza un escáner estático a los paquetes cifrados que le dice a tu bitácora si el PIN final que tanto buscas es par o impar.
+   - CUÁNDO USAR: Úsalo después de haber acotado los números (quizás mediante el feedback del servidor al intentar un número), para eliminar de golpe muchas de las posibilidades que quedan, reduciendo el azar y maximizando el golpe final.
+
+>> TÁCTICAS PARA LA APROXIMACIÓN SEGURA (CÓMO GANAR)
+1. Analiza con NMAP: Nada más empezar arranca tu Script_NMAP. Convertirás una posibilidad de 1 entre 100 a tener que buscar apenas entre 50 números nada más... ¡Y ya habrás descartado la mitad peligrosa!
+2. Fuerza Bruta al Medio, Escucha a la Consola: Siempre tira el número justo por la mitad del nuevo rango. Ej: Si sabes que está entre 1 y 50 gracias a NMAP, prueba tu ataque metiendo un '25'. 
+   - El sistema te gritará "El nodo objetivo está en una IP SUPERIOR" (Significa que era mayor de 25, por ende ahora sabes que está entre 26 y 50).
+   - O si dice "El nodo está en RED INFERIOR" (Significa que es menor, por ende está entre 1 y 24).
+3. Paridad Táctica: Antes de perder tus últimos ciclos, usa un Decrypt_Paridad si te ves cerca para aumentar al 50% extra tus probabilidades en ese último puñado de dudas.
+
+>> COMO EJECUTAR E INICIALIZAR TERMINAL
+Abre tu consola original (CMD/PowerShell) y asegúrate de navegar al entorno del sistema:
+   > cd "C:\Users\HP\Documents\IBRAHIM USANDO LAPTOP\proyecto_java\proyecto_java"
+   
+Ejecuta el comando para que la máquina virtual intercepte los paquetes compilando tus scripts:
+   > javac *.java
+   
+Finalmente, pon en marcha el núcleo y ponte los audífonos:
+   > java MotorJuego
+
+
+> BUENA SUERTE AFUERA. LA VAS A NECESITAR DEFINITIVAMENTE.
+=========================================================

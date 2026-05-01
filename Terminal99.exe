@@ -1,0 +1,53 @@
+import javax.swing.*;
+import java.awt.*;
+import java.io.*;
+
+public class Terminal99 {
+    public static void main(String[] args) {
+        try {
+            UIManager.setLookAndFeel(UIManager.getCrossPlatformLookAndFeelClassName());
+        } catch (Exception e) {}
+
+        JFrame splash = new JFrame("TERMINAL 99");
+        splash.setSize(600, 400);
+        splash.setUndecorated(true);
+        splash.setLocationRelativeTo(null);
+        splash.setLayout(new BorderLayout());
+
+        JPanel bg = new JPanel() {
+            @Override
+            protected void paintComponent(Graphics g) {
+                g.setColor(new Color(5, 20, 5));
+                g.fillRect(0, 0, getWidth(), getHeight());
+                Graphics2D g2 = (Graphics2D) g;
+                g2.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
+                g.setColor(new Color(139, 172, 15, 180));
+                g.setFont(new Font("Monospaced", Font.BOLD, 72));
+                g.drawString("TERMINAL", 80, 120);
+                g.drawString("99", 220, 200);
+                g.setFont(new Font("Monospaced", Font.BOLD, 24));
+                g.setColor(new Color(0, 255, 100));
+                g.drawString("BRECHA DE SEGURIDAD", 120, 260);
+                g.setColor(new Color(100, 150, 100));
+                g.setFont(new Font("Monospaced", Font.PLAIN, 14));
+                g.drawString("Cargando sistema...", 200, 340);
+            }
+        };
+
+        splash.add(bg);
+        splash.setVisible(true);
+
+        new Thread(() -> {
+            try {
+                Thread.sleep(2500);
+            } catch (Exception e) {}
+
+            SwingUtilities.invokeLater(() -> {
+                splash.dispose();
+                MotorGrafico engine = new MotorGrafico();
+                InterfazGrafica gui = new InterfazGrafica(engine);
+                engine.setUI(gui);
+            });
+        }).start();
+    }
+}
